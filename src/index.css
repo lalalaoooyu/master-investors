@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap');
+
+@theme {
+  --color-morandi-blue: #7B9DB7;
+  --color-morandi-light: #A8C0D4;
+  --color-morandi-bg: #F5F7FA;
+  --color-morandi-border: #E8EDF2;
+  --color-text-primary: #2C3E50;
+  --color-text-secondary: #8899A6;
+  --font-serif: 'Noto Serif SC', serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-morandi-bg);
+  color: var(--color-text-primary);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--color-morandi-light);
+  border-radius: 2px;
+}
